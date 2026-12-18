@@ -1,0 +1,8 @@
+﻿snapshot,groupe_nouveaux,concepts_anciens_relies,communautes_t-1_reliees,n_communautes_reliees,pont
+2,"Transformer, LLM","Apprentissage profond, Graphe de connaissances","K1, K2",2,True
+2,"Recherche sémantique, Recherche d'information","TALN, Graphe de connaissances",K2,1,False
+2,KG embeddings,"Graphe de connaissances, Recommandation",K2,1,False
+3,"Graph RAG, Applications Graph RAG","Graphe de connaissances, LLM, Recherche sémantique","K2, K4, K5",3,True
+3,KG temporel,"Graphe de connaissances, Détection de communautés","K3, K4",2,True
+3,Recommandation explicable,"Recommandation, XAI",K4,1,False
+3,Complétion de KG,"Graphe de connaissances, KG embeddings",K4,1,False

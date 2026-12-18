@@ -1,0 +1,31 @@
+id,concept,label_court,categorie,snapshot
+C1,Intelligence artificielle,IA,Domaine,1
+C2,Apprentissage automatique,Apprentissage auto.,Domaine,1
+C3,Apprentissage profond,Apprentissage profond,Domaine,1
+C4,Traitement automatique du langage naturel,TALN,Domaine,1
+C5,Graphe de connaissances,Graphe de connaissances,Technologie,1
+C6,Réseaux de neurones sur graphes,GNN,Méthode,1
+C7,Détection de communautés,Détection de communautés,Méthode,1
+C8,Analyse de centralité,Analyse de centralité,Méthode,1
+C9,Modularité,Modularité,Mesure,1
+C10,Algorithme de Louvain,Louvain,Algorithme,1
+C11,Web sémantique,Web sémantique,Technologie,1
+C12,Ontologie,Ontologie,Concept,1
+C13,Reconnaissance d'entités,Reconnaissance d'entités,Méthode,1
+C14,Extraction de relations,Extraction de relations,Méthode,1
+C15,Fouille de données,Fouille de données,Domaine,1
+C16,Analyse des réseaux sociaux,Réseaux sociaux,Domaine,1
+C17,Regroupement (Clustering),Clustering,Méthode,1
+C18,Systèmes de recommandation,Recommandation,Application,1
+C19,Intelligence artificielle explicable,XAI,Domaine,1
+C20,Big Data,Big Data,Technologie,1
+C21,Modèles Transformer,Transformer,Méthode,2
+C22,Grands modèles de langage (LLM),LLM,Modèle,2
+C23,Représentation vectorielle des graphes de connaissances,KG embeddings,Méthode,2
+C24,Recherche sémantique,Recherche sémantique,Application,2
+C25,Recherche d'information,Recherche d'information,Domaine,2
+C26,Génération augmentée par récupération sur graphes (Graph RAG),Graph RAG,Méthode,3
+C27,Applications de Graph RAG,Applications Graph RAG,Application,3
+C28,Complétion de graphes de connaissances,Complétion de KG,Méthode,3
+C29,Graphe de connaissances temporel,KG temporel,Technologie,3
+C30,Recommandation explicable,Recommandation explicable,Application,3

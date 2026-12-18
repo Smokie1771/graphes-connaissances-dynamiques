@@ -1,0 +1,7 @@
+﻿id,label,concept,n_composantes,taille_lcc,part_lcc,efficacite_globale,perte_efficacite_%,noeuds_detaches
+C5,Graphe de connaissances,Graphe de connaissances,4,15,0.7894736842105263,0.24505708716235053,43.021603229639105,"Web sémantique, Ontologie, Recommandation, XAI"
+C7,Détection de communautés,Détection de communautés,3,17,0.8947368421052632,0.34757727652464476,19.184561444402433,"Modularité, Louvain"
+C2,Apprentissage auto.,Apprentissage automatique,2,18,0.9473684210526315,0.381105541631857,11.388880795366756,Apprentissage profond
+C11,Web sémantique,Web sémantique,2,18,0.9473684210526315,0.4001949317738788,6.950393183311918,Ontologie
+C6,GNN,Réseaux de neurones sur graphes,1,19,1.0,0.4114035087719299,4.344279012849303,
+C1,IA,Intelligence artificielle,1,19,1.0,0.4165692007797267,3.143200308201461,

@@ -1,0 +1,7 @@
+﻿source,cible,longueur,n_chemins_minimaux,chemin
+Big Data,Algorithme de Louvain,4,1,Big Data → Fouille de données → Clustering → Détection de communautés → Louvain
+Ontologie,Systèmes de recommandation,3,1,Ontologie → Web sémantique → Graphe de connaissances → Recommandation
+Intelligence artificielle explicable,Analyse des réseaux sociaux,3,1,XAI → Graphe de connaissances → Analyse de centralité → Réseaux sociaux
+Apprentissage profond,Modularité,6,2,Apprentissage profond → Apprentissage auto. → IA → Graphe de connaissances → GNN → Détection de communautés → Modularité
+Reconnaissance d'entités,Regroupement (Clustering),4,1,Reconnaissance d'entités → Graphe de connaissances → GNN → Détection de communautés → Clustering
+Intelligence artificielle,Ontologie,3,1,IA → Graphe de connaissances → Web sémantique → Ontologie

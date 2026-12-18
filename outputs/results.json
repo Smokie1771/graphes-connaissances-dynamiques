@@ -1,0 +1,1611 @@
+{
+  "etape1": {
+    "n_noeuds": 20,
+    "n_relations_orientees": 24,
+    "n_aretes_non_orientees": 23,
+    "paires_multi_relations": [
+      [
+        "Détection de communautés",
+        "Modularité",
+        [
+          "utilise",
+          "évalue"
+        ]
+      ]
+    ],
+    "categories": {
+      "Domaine": 7,
+      "Méthode": 6,
+      "Technologie": 3,
+      "Mesure": 1,
+      "Algorithme": 1,
+      "Concept": 1,
+      "Application": 1
+    },
+    "types_relations": {
+      "utilise": 14,
+      "favorise": 4,
+      "inclut": 3,
+      "repose sur": 1,
+      "analyse": 1,
+      "évalue": 1
+    },
+    "noeuds_isoles": [],
+    "degre_moyen": 2.3,
+    "densite": 0.12105263157894737
+  },
+  "etape2": {
+    "top5": {
+      "degree_centrality": [
+        "Graphe de connaissances",
+        "Détection de communautés",
+        "Apprentissage auto.",
+        "TALN",
+        "GNN"
+      ],
+      "betweenness": [
+        "Graphe de connaissances",
+        "Détection de communautés",
+        "GNN",
+        "Apprentissage auto.",
+        "IA"
+      ],
+      "closeness": [
+        "Graphe de connaissances",
+        "GNN",
+        "IA",
+        "Analyse de centralité",
+        "Détection de communautés"
+      ]
+    },
+    "spearman": {
+      "degree_centrality ~ betweenness": 0.8600564939537726,
+      "degree_centrality ~ closeness": 0.6588783689096055,
+      "betweenness ~ closeness": 0.6944920866325104
+    },
+    "top5_commun": [
+      "Graphe de connaissances",
+      "GNN",
+      "Détection de communautés"
+    ],
+    "valeurs_top": [
+      {
+        "label": "Graphe de connaissances",
+        "degre": 8,
+        "degree_centrality": 0.42105263157894735,
+        "betweenness": 0.6169590643274854,
+        "closeness": 0.5135135135135135
+      },
+      {
+        "label": "Détection de communautés",
+        "degre": 5,
+        "degree_centrality": 0.2631578947368421,
+        "betweenness": 0.3128654970760234,
+        "closeness": 0.3877551020408163
+      },
+      {
+        "label": "Apprentissage auto.",
+        "degre": 4,
+        "degree_centrality": 0.21052631578947367,
+        "betweenness": 0.21929824561403508,
+        "closeness": 0.36538461538461536
+      },
+      {
+        "label": "TALN",
+        "degre": 3,
+        "degree_centrality": 0.15789473684210525,
+        "betweenness": 0.049707602339181284,
+        "closeness": 0.34545454545454546
+      },
+      {
+        "label": "GNN",
+        "degre": 2,
+        "degree_centrality": 0.10526315789473684,
+        "betweenness": 0.23391812865497075,
+        "closeness": 0.4318181818181818
+      },
+      {
+        "label": "IA",
+        "degre": 2,
+        "degree_centrality": 0.10526315789473684,
+        "betweenness": 0.16374269005847952,
+        "closeness": 0.41304347826086957
+      }
+    ]
+  },
+  "etape3": {
+    "global": {
+      "1": {
+        "n_noeuds": 20,
+        "n_aretes": 23,
+        "connexe": true,
+        "n_composantes": 1,
+        "tailles_composantes": [
+          20
+        ],
+        "plus_grande_composante": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C8",
+          "C9",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C18",
+          "C19",
+          "C20"
+        ],
+        "noeuds_isoles": [],
+        "densite": 0.12105263157894737,
+        "diametre_lcc": 6,
+        "distance_moyenne_lcc": 2.9,
+        "efficacite_globale": 0.4300877192982458,
+        "clustering_moyen": 0.0,
+        "faiblement_connexe_oriente": true,
+        "n_composantes_fortement_connexes": 19,
+        "cycles_orientes": [
+          [
+            "C7",
+            "C9"
+          ]
+        ]
+      },
+      "2": {
+        "n_noeuds": 25,
+        "n_aretes": 31,
+        "connexe": true,
+        "n_composantes": 1,
+        "tailles_composantes": [
+          25
+        ],
+        "plus_grande_composante": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C8",
+          "C9",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C18",
+          "C19",
+          "C20",
+          "C21",
+          "C22",
+          "C23",
+          "C24",
+          "C25"
+        ],
+        "noeuds_isoles": [],
+        "densite": 0.10333333333333333,
+        "diametre_lcc": 6,
+        "distance_moyenne_lcc": 2.9066666666666667,
+        "efficacite_globale": 0.4208888888888897,
+        "clustering_moyen": 0.08072727272727272,
+        "faiblement_connexe_oriente": true,
+        "n_composantes_fortement_connexes": 22,
+        "cycles_orientes": [
+          [
+            "C7",
+            "C9"
+          ],
+          [
+            "C18",
+            "C23",
+            "C5"
+          ]
+        ]
+      },
+      "3": {
+        "n_noeuds": 30,
+        "n_aretes": 41,
+        "connexe": true,
+        "n_composantes": 1,
+        "tailles_composantes": [
+          30
+        ],
+        "plus_grande_composante": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "C7",
+          "C8",
+          "C9",
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "C15",
+          "C16",
+          "C17",
+          "C18",
+          "C19",
+          "C20",
+          "C21",
+          "C22",
+          "C23",
+          "C24",
+          "C25",
+          "C26",
+          "C27",
+          "C28",
+          "C29",
+          "C30"
+        ],
+        "noeuds_isoles": [],
+        "densite": 0.09425287356321839,
+        "diametre_lcc": 6,
+        "distance_moyenne_lcc": 2.9080459770114944,
+        "efficacite_globale": 0.4171647509578529,
+        "clustering_moyen": 0.08998778998778997,
+        "faiblement_connexe_oriente": true,
+        "n_composantes_fortement_connexes": 26,
+        "cycles_orientes": [
+          [
+            "C7",
+            "C9"
+          ],
+          [
+            "C18",
+            "C23",
+            "C28",
+            "C5"
+          ]
+        ]
+      }
+    },
+    "points_articulation": [
+      "Apprentissage auto.",
+      "Graphe de connaissances",
+      "Détection de communautés",
+      "Web sémantique"
+    ],
+    "ponts": [
+      [
+        "Apprentissage auto.",
+        "Apprentissage profond"
+      ],
+      [
+        "Graphe de connaissances",
+        "Web sémantique"
+      ],
+      [
+        "Graphe de connaissances",
+        "Recommandation"
+      ],
+      [
+        "Graphe de connaissances",
+        "XAI"
+      ],
+      [
+        "Détection de communautés",
+        "Modularité"
+      ],
+      [
+        "Détection de communautés",
+        "Louvain"
+      ],
+      [
+        "Web sémantique",
+        "Ontologie"
+      ]
+    ],
+    "articulations_par_snapshot": {
+      "1": [
+        "Apprentissage auto.",
+        "Graphe de connaissances",
+        "Détection de communautés",
+        "Web sémantique"
+      ],
+      "2": [
+        "Graphe de connaissances",
+        "Détection de communautés",
+        "Web sémantique"
+      ],
+      "3": [
+        "Graphe de connaissances",
+        "Détection de communautés",
+        "Web sémantique"
+      ]
+    },
+    "n_ponts_par_snapshot": {
+      "1": 7,
+      "2": 5,
+      "3": 4
+    },
+    "ponts_par_snapshot": {
+      "1": [
+        [
+          "Apprentissage auto.",
+          "Apprentissage profond"
+        ],
+        [
+          "Graphe de connaissances",
+          "Web sémantique"
+        ],
+        [
+          "Graphe de connaissances",
+          "Recommandation"
+        ],
+        [
+          "Graphe de connaissances",
+          "XAI"
+        ],
+        [
+          "Détection de communautés",
+          "Modularité"
+        ],
+        [
+          "Détection de communautés",
+          "Louvain"
+        ],
+        [
+          "Web sémantique",
+          "Ontologie"
+        ]
+      ],
+      "2": [
+        [
+          "Graphe de connaissances",
+          "Web sémantique"
+        ],
+        [
+          "Graphe de connaissances",
+          "XAI"
+        ],
+        [
+          "Détection de communautés",
+          "Modularité"
+        ],
+        [
+          "Détection de communautés",
+          "Louvain"
+        ],
+        [
+          "Web sémantique",
+          "Ontologie"
+        ]
+      ],
+      "3": [
+        [
+          "Graphe de connaissances",
+          "Web sémantique"
+        ],
+        [
+          "Détection de communautés",
+          "Modularité"
+        ],
+        [
+          "Détection de communautés",
+          "Louvain"
+        ],
+        [
+          "Web sémantique",
+          "Ontologie"
+        ]
+      ]
+    }
+  },
+  "etape4": {
+    "communautes_s1": {
+      "K1": {
+        "nom": "Apprentissage automatique & données",
+        "concepts": [
+          "IA",
+          "Apprentissage auto.",
+          "Apprentissage profond",
+          "Fouille de données",
+          "Clustering",
+          "Big Data"
+        ]
+      },
+      "K2": {
+        "nom": "Graphe de connaissances & TALN",
+        "concepts": [
+          "TALN",
+          "Graphe de connaissances",
+          "Reconnaissance d'entités",
+          "Extraction de relations",
+          "Recommandation",
+          "XAI"
+        ]
+      },
+      "K3": {
+        "nom": "Analyse de réseaux & communautés",
+        "concepts": [
+          "GNN",
+          "Détection de communautés",
+          "Analyse de centralité",
+          "Modularité",
+          "Louvain",
+          "Réseaux sociaux"
+        ]
+      },
+      "K4": {
+        "nom": "Web sémantique",
+        "concepts": [
+          "Web sémantique",
+          "Ontologie"
+        ]
+      }
+    },
+    "modularite_s1": 0.4496527777777778,
+    "louvain_stabilite": {
+      "1": {
+        "modularity": 0.4496527777777778,
+        "n_partitions_distinctes": 2,
+        "frequence_meilleure": 0.77,
+        "modularite_min": 0.4470486111111111,
+        "modularite_max": 0.4496527777777778,
+        "modularite_moyenne_runs": 0.4490538194444445
+      },
+      "2": {
+        "modularity": 0.46533203125,
+        "n_partitions_distinctes": 2,
+        "frequence_meilleure": 0.66,
+        "modularite_min": 0.46533203125,
+        "modularite_max": 0.46533203125,
+        "modularite_moyenne_runs": 0.46533203125
+      },
+      "3": {
+        "modularity": 0.4606009070294784,
+        "n_partitions_distinctes": 8,
+        "frequence_meilleure": 0.685,
+        "modularite_min": 0.4520975056689342,
+        "modularite_max": 0.4606009070294784,
+        "modularite_moyenne_runs": 0.4594331065759637
+      }
+    },
+    "vs_categories": {
+      "1": {
+        "NMI": 0.3493471253457064,
+        "ARI": 0.04712625378124503,
+        "modularite_partition_par_categorie": -0.024305555555555556
+      },
+      "2": {
+        "NMI": 0.3015356303660348,
+        "ARI": -0.034858387799564274,
+        "modularite_partition_par_categorie": -0.0283203125
+      },
+      "3": {
+        "NMI": 0.23847465539897847,
+        "ARI": -0.05163184251424625,
+        "modularite_partition_par_categorie": 0.02891156462585032
+      }
+    },
+    "resolution": [
+      {
+        "resolution": 0.5,
+        "n_communautes": 3,
+        "modularite_Q(gamma=1)": 0.4470486111111111
+      },
+      {
+        "resolution": 0.75,
+        "n_communautes": 3,
+        "modularite_Q(gamma=1)": 0.4470486111111111
+      },
+      {
+        "resolution": 1.0,
+        "n_communautes": 4,
+        "modularite_Q(gamma=1)": 0.4496527777777778
+      },
+      {
+        "resolution": 1.25,
+        "n_communautes": 6,
+        "modularite_Q(gamma=1)": 0.4340277777777778
+      },
+      {
+        "resolution": 1.5,
+        "n_communautes": 6,
+        "modularite_Q(gamma=1)": 0.4340277777777778
+      },
+      {
+        "resolution": 2.0,
+        "n_communautes": 7,
+        "modularite_Q(gamma=1)": 0.4184027777777778
+      }
+    ]
+  },
+  "etape5": {
+    "par_snapshot": [
+      {
+        "snapshot": 1,
+        "n_noeuds": 20,
+        "n_relations": 24,
+        "n_aretes": 23,
+        "densite": 0.12105263157894737,
+        "degre_moyen": 2.3,
+        "n_communautes": 4,
+        "modularite": 0.4496527777777778,
+        "partitions_distinctes_200_graines": 2,
+        "frequence_partition_retenue": 0.77,
+        "Q_min_runs": 0.4470486111111111,
+        "Q_moyenne_runs": 0.4490538194444445,
+        "NMI_communautes_vs_categories": 0.3493471253457064,
+        "ARI_communautes_vs_categories": 0.04712625378124503,
+        "Q_partition_par_categorie": -0.024305555555555556,
+        "part_aretes_inter_communautes": 0.2608695652173913
+      },
+      {
+        "snapshot": 2,
+        "n_noeuds": 25,
+        "n_relations": 32,
+        "n_aretes": 31,
+        "densite": 0.10333333333333333,
+        "degre_moyen": 2.48,
+        "n_communautes": 5,
+        "modularite": 0.46533203125,
+        "partitions_distinctes_200_graines": 2,
+        "frequence_partition_retenue": 0.66,
+        "Q_min_runs": 0.46533203125,
+        "Q_moyenne_runs": 0.46533203125,
+        "NMI_communautes_vs_categories": 0.3015356303660348,
+        "ARI_communautes_vs_categories": -0.034858387799564274,
+        "Q_partition_par_categorie": -0.0283203125,
+        "part_aretes_inter_communautes": 0.3225806451612903
+      },
+      {
+        "snapshot": 3,
+        "n_noeuds": 30,
+        "n_relations": 42,
+        "n_aretes": 41,
+        "densite": 0.09425287356321839,
+        "degre_moyen": 2.7333333333333334,
+        "n_communautes": 5,
+        "modularite": 0.4606009070294784,
+        "partitions_distinctes_200_graines": 8,
+        "frequence_partition_retenue": 0.685,
+        "Q_min_runs": 0.4520975056689342,
+        "Q_moyenne_runs": 0.4594331065759637,
+        "NMI_communautes_vs_categories": 0.23847465539897847,
+        "ARI_communautes_vs_categories": -0.05163184251424625,
+        "Q_partition_par_categorie": 0.02891156462585032,
+        "part_aretes_inter_communautes": 0.3170731707317073
+      }
+    ],
+    "communautes": {
+      "1": {
+        "K1": {
+          "nom": "Apprentissage automatique & données",
+          "concepts": [
+            "IA",
+            "Apprentissage auto.",
+            "Apprentissage profond",
+            "Fouille de données",
+            "Clustering",
+            "Big Data"
+          ]
+        },
+        "K2": {
+          "nom": "Graphe de connaissances & TALN",
+          "concepts": [
+            "TALN",
+            "Graphe de connaissances",
+            "Reconnaissance d'entités",
+            "Extraction de relations",
+            "Recommandation",
+            "XAI"
+          ]
+        },
+        "K3": {
+          "nom": "Analyse de réseaux & communautés",
+          "concepts": [
+            "GNN",
+            "Détection de communautés",
+            "Analyse de centralité",
+            "Modularité",
+            "Louvain",
+            "Réseaux sociaux"
+          ]
+        },
+        "K4": {
+          "nom": "Web sémantique",
+          "concepts": [
+            "Web sémantique",
+            "Ontologie"
+          ]
+        }
+      },
+      "2": {
+        "K4": {
+          "nom": "Graphe de connaissances & usages",
+          "concepts": [
+            "Graphe de connaissances",
+            "Web sémantique",
+            "Ontologie",
+            "Recommandation",
+            "XAI",
+            "KG embeddings"
+          ]
+        },
+        "K3": {
+          "nom": "Analyse de réseaux & communautés",
+          "concepts": [
+            "GNN",
+            "Détection de communautés",
+            "Analyse de centralité",
+            "Modularité",
+            "Louvain",
+            "Réseaux sociaux"
+          ]
+        },
+        "K5": {
+          "nom": "Apprentissage profond & LLM",
+          "concepts": [
+            "IA",
+            "Apprentissage auto.",
+            "Apprentissage profond",
+            "Transformer",
+            "LLM"
+          ]
+        },
+        "K2": {
+          "nom": "TALN & recherche d'information",
+          "concepts": [
+            "TALN",
+            "Reconnaissance d'entités",
+            "Extraction de relations",
+            "Recherche sémantique",
+            "Recherche d'information"
+          ]
+        },
+        "K1": {
+          "nom": "Fouille de données & Big Data",
+          "concepts": [
+            "Fouille de données",
+            "Clustering",
+            "Big Data"
+          ]
+        }
+      },
+      "3": {
+        "K4": {
+          "nom": "Graphe de connaissances & usages",
+          "concepts": [
+            "Graphe de connaissances",
+            "Web sémantique",
+            "Ontologie",
+            "Recommandation",
+            "XAI",
+            "KG embeddings",
+            "Complétion de KG",
+            "Recommandation explicable"
+          ]
+        },
+        "K3": {
+          "nom": "Analyse de réseaux & communautés",
+          "concepts": [
+            "GNN",
+            "Détection de communautés",
+            "Analyse de centralité",
+            "Modularité",
+            "Louvain",
+            "Réseaux sociaux",
+            "KG temporel"
+          ]
+        },
+        "K1": {
+          "nom": "Apprentissage automatique & données",
+          "concepts": [
+            "IA",
+            "Apprentissage auto.",
+            "Fouille de données",
+            "Clustering",
+            "Big Data"
+          ]
+        },
+        "K5": {
+          "nom": "LLM & Graph RAG",
+          "concepts": [
+            "Apprentissage profond",
+            "Transformer",
+            "LLM",
+            "Graph RAG",
+            "Applications Graph RAG"
+          ]
+        },
+        "K2": {
+          "nom": "TALN & recherche d'information",
+          "concepts": [
+            "TALN",
+            "Reconnaissance d'entités",
+            "Extraction de relations",
+            "Recherche sémantique",
+            "Recherche d'information"
+          ]
+        }
+      }
+    },
+    "evenements": {
+      "2": [
+        {
+          "communaute_t": "K4",
+          "type": "croissance + absorption de K2",
+          "predecesseurs": [
+            "K4"
+          ],
+          "apports_de": {
+            "K2": 3,
+            "K4": 2
+          }
+        },
+        {
+          "communaute_t": "K3",
+          "type": "continuation",
+          "predecesseurs": [
+            "K3"
+          ],
+          "apports_de": {
+            "K3": 6
+          }
+        },
+        {
+          "communaute_t": "K5",
+          "type": "naissance + absorption de K1",
+          "predecesseurs": [],
+          "apports_de": {
+            "K1": 3
+          }
+        },
+        {
+          "communaute_t": "K2",
+          "type": "contraction",
+          "predecesseurs": [
+            "K2"
+          ],
+          "apports_de": {
+            "K2": 3
+          }
+        },
+        {
+          "communaute_t": "K1",
+          "type": "contraction",
+          "predecesseurs": [
+            "K1"
+          ],
+          "apports_de": {
+            "K1": 3
+          }
+        }
+      ],
+      "3": [
+        {
+          "communaute_t": "K4",
+          "type": "croissance",
+          "predecesseurs": [
+            "K4"
+          ],
+          "apports_de": {
+            "K4": 6
+          }
+        },
+        {
+          "communaute_t": "K3",
+          "type": "croissance",
+          "predecesseurs": [
+            "K3"
+          ],
+          "apports_de": {
+            "K3": 6
+          }
+        },
+        {
+          "communaute_t": "K1",
+          "type": "croissance + absorption de K5",
+          "predecesseurs": [
+            "K1"
+          ],
+          "apports_de": {
+            "K5": 2,
+            "K1": 3
+          }
+        },
+        {
+          "communaute_t": "K5",
+          "type": "continuation",
+          "predecesseurs": [
+            "K5"
+          ],
+          "apports_de": {
+            "K5": 3
+          }
+        },
+        {
+          "communaute_t": "K2",
+          "type": "continuation",
+          "predecesseurs": [
+            "K2"
+          ],
+          "apports_de": {
+            "K2": 5
+          }
+        }
+      ]
+    }
+  },
+  "etape6": {
+    "evenements": [
+      {
+        "transition": "S1 → S2",
+        "communaute": "K4",
+        "nom": "Graphe de connaissances & usages",
+        "evenement": "croissance + absorption de K2",
+        "predecesseurs": "K4",
+        "apports (concepts)": "K2:3, K4:2"
+      },
+      {
+        "transition": "S1 → S2",
+        "communaute": "K3",
+        "nom": "Analyse de réseaux & communautés",
+        "evenement": "continuation",
+        "predecesseurs": "K3",
+        "apports (concepts)": "K3:6"
+      },
+      {
+        "transition": "S1 → S2",
+        "communaute": "K5",
+        "nom": "Apprentissage profond & LLM",
+        "evenement": "naissance + absorption de K1",
+        "predecesseurs": "-",
+        "apports (concepts)": "K1:3"
+      },
+      {
+        "transition": "S1 → S2",
+        "communaute": "K2",
+        "nom": "TALN & recherche d'information",
+        "evenement": "contraction",
+        "predecesseurs": "K2",
+        "apports (concepts)": "K2:3"
+      },
+      {
+        "transition": "S1 → S2",
+        "communaute": "K1",
+        "nom": "Fouille de données & Big Data",
+        "evenement": "contraction",
+        "predecesseurs": "K1",
+        "apports (concepts)": "K1:3"
+      },
+      {
+        "transition": "S2 → S3",
+        "communaute": "K4",
+        "nom": "Graphe de connaissances & usages",
+        "evenement": "croissance",
+        "predecesseurs": "K4",
+        "apports (concepts)": "K4:6"
+      },
+      {
+        "transition": "S2 → S3",
+        "communaute": "K3",
+        "nom": "Analyse de réseaux & communautés",
+        "evenement": "croissance",
+        "predecesseurs": "K3",
+        "apports (concepts)": "K3:6"
+      },
+      {
+        "transition": "S2 → S3",
+        "communaute": "K1",
+        "nom": "Apprentissage automatique & données",
+        "evenement": "croissance + absorption de K5",
+        "predecesseurs": "K1",
+        "apports (concepts)": "K5:2, K1:3"
+      },
+      {
+        "transition": "S2 → S3",
+        "communaute": "K5",
+        "nom": "LLM & Graph RAG",
+        "evenement": "continuation",
+        "predecesseurs": "K5",
+        "apports (concepts)": "K5:3"
+      },
+      {
+        "transition": "S2 → S3",
+        "communaute": "K2",
+        "nom": "TALN & recherche d'information",
+        "evenement": "continuation",
+        "predecesseurs": "K2",
+        "apports (concepts)": "K2:5"
+      }
+    ],
+    "emergence": [
+      {
+        "snapshot": 2,
+        "reference": 1,
+        "nom": "Apprentissage profond & LLM",
+        "communaute": "K5",
+        "taille": 5,
+        "nouveaux_concepts": "Transformer, LLM",
+        "part_nouveaux_concepts": 0.4,
+        "part_nouvelles_aretes": 0.5,
+        "jaccard_max": 0.375,
+        "croissance": -0.16666666666666663,
+        "delta_intermediarite": 0.02939867785405542,
+        "score_emergence": 0.5083333333333333,
+        "emergente": true
+      },
+      {
+        "snapshot": 2,
+        "reference": 1,
+        "nom": "TALN & recherche d'information",
+        "communaute": "K2",
+        "taille": 5,
+        "nouveaux_concepts": "Recherche sémantique, Recherche d'information",
+        "part_nouveaux_concepts": 0.4,
+        "part_nouvelles_aretes": 0.5,
+        "jaccard_max": 0.375,
+        "croissance": -0.16666666666666663,
+        "delta_intermediarite": 0.059274091024663106,
+        "score_emergence": 0.5083333333333333,
+        "emergente": true
+      },
+      {
+        "snapshot": 2,
+        "reference": 1,
+        "nom": "Graphe de connaissances & usages",
+        "communaute": "K4",
+        "taille": 6,
+        "nouveaux_concepts": "KG embeddings",
+        "part_nouveaux_concepts": 0.16666666666666666,
+        "part_nouvelles_aretes": 0.3333333333333333,
+        "jaccard_max": 0.3333333333333333,
+        "croissance": 0.0,
+        "delta_intermediarite": 0.04408212560386482,
+        "score_emergence": 0.3888888888888889,
+        "emergente": false
+      },
+      {
+        "snapshot": 2,
+        "reference": 1,
+        "nom": "Fouille de données & Big Data",
+        "communaute": "K1",
+        "taille": 3,
+        "nouveaux_concepts": "",
+        "part_nouveaux_concepts": 0.0,
+        "part_nouvelles_aretes": 0.0,
+        "jaccard_max": 0.5,
+        "croissance": -0.5,
+        "delta_intermediarite": -0.07573735062293416,
+        "score_emergence": 0.16666666666666666,
+        "emergente": false
+      },
+      {
+        "snapshot": 2,
+        "reference": 1,
+        "nom": "Analyse de réseaux & communautés",
+        "communaute": "K3",
+        "taille": 6,
+        "nouveaux_concepts": "",
+        "part_nouveaux_concepts": 0.0,
+        "part_nouvelles_aretes": 0.0,
+        "jaccard_max": 1.0,
+        "croissance": 0.0,
+        "delta_intermediarite": -0.09566488685481822,
+        "score_emergence": 0.0,
+        "emergente": false
+      },
+      {
+        "snapshot": 3,
+        "reference": 2,
+        "nom": "LLM & Graph RAG",
+        "communaute": "K5",
+        "taille": 5,
+        "nouveaux_concepts": "Graph RAG, Applications Graph RAG",
+        "part_nouveaux_concepts": 0.4,
+        "part_nouvelles_aretes": 0.5,
+        "jaccard_max": 0.42857142857142855,
+        "croissance": 0.0,
+        "delta_intermediarite": 0.02276854769893963,
+        "score_emergence": 0.4904761904761905,
+        "emergente": false
+      },
+      {
+        "snapshot": 3,
+        "reference": 2,
+        "nom": "Graphe de connaissances & usages",
+        "communaute": "K4",
+        "taille": 8,
+        "nouveaux_concepts": "Complétion de KG, Recommandation explicable",
+        "part_nouveaux_concepts": 0.25,
+        "part_nouvelles_aretes": 0.4,
+        "jaccard_max": 0.75,
+        "croissance": 0.33333333333333326,
+        "delta_intermediarite": 0.10132408285653083,
+        "score_emergence": 0.3,
+        "emergente": false
+      },
+      {
+        "snapshot": 3,
+        "reference": 2,
+        "nom": "Analyse de réseaux & communautés",
+        "communaute": "K3",
+        "taille": 7,
+        "nouveaux_concepts": "KG temporel",
+        "part_nouveaux_concepts": 0.14285714285714285,
+        "part_nouvelles_aretes": 0.16666666666666666,
+        "jaccard_max": 0.8571428571428571,
+        "croissance": 0.16666666666666674,
+        "delta_intermediarite": -0.05689570180895953,
+        "score_emergence": 0.1507936507936508,
+        "emergente": false
+      },
+      {
+        "snapshot": 3,
+        "reference": 2,
+        "nom": "Apprentissage automatique & données",
+        "communaute": "K1",
+        "taille": 5,
+        "nouveaux_concepts": "",
+        "part_nouveaux_concepts": 0.0,
+        "part_nouvelles_aretes": 0.0,
+        "jaccard_max": 0.6,
+        "croissance": 0.6666666666666667,
+        "delta_intermediarite": -0.09859407031178286,
+        "score_emergence": 0.13333333333333333,
+        "emergente": false
+      },
+      {
+        "snapshot": 3,
+        "reference": 2,
+        "nom": "TALN & recherche d'information",
+        "communaute": "K2",
+        "taille": 5,
+        "nouveaux_concepts": "",
+        "part_nouveaux_concepts": 0.0,
+        "part_nouvelles_aretes": 0.0,
+        "jaccard_max": 1.0,
+        "croissance": 0.0,
+        "delta_intermediarite": 0.003268348818787875,
+        "score_emergence": 0.0,
+        "emergente": false
+      },
+      {
+        "snapshot": 3,
+        "reference": 1,
+        "nom": "LLM & Graph RAG",
+        "communaute": "K5",
+        "taille": 5,
+        "nouveaux_concepts": "Transformer, LLM, Graph RAG, Applications Graph RAG",
+        "part_nouveaux_concepts": 0.8,
+        "part_nouvelles_aretes": 1.0,
+        "jaccard_max": 0.1,
+        "croissance": -0.16666666666666663,
+        "delta_intermediarite": 0.15803424818203143,
+        "score_emergence": 0.9,
+        "emergente": true
+      },
+      {
+        "snapshot": 3,
+        "reference": 1,
+        "nom": "Graphe de connaissances & usages",
+        "communaute": "K4",
+        "taille": 8,
+        "nouveaux_concepts": "KG embeddings, Complétion de KG, Recommandation explicable",
+        "part_nouveaux_concepts": 0.375,
+        "part_nouvelles_aretes": 0.6,
+        "jaccard_max": 0.2727272727272727,
+        "croissance": 0.33333333333333326,
+        "delta_intermediarite": 0.14540620846039565,
+        "score_emergence": 0.5674242424242424,
+        "emergente": true
+      },
+      {
+        "snapshot": 3,
+        "reference": 1,
+        "nom": "TALN & recherche d'information",
+        "communaute": "K2",
+        "taille": 5,
+        "nouveaux_concepts": "Recherche sémantique, Recherche d'information",
+        "part_nouveaux_concepts": 0.4,
+        "part_nouvelles_aretes": 0.5,
+        "jaccard_max": 0.375,
+        "croissance": -0.16666666666666663,
+        "delta_intermediarite": 0.06254243984345098,
+        "score_emergence": 0.5083333333333333,
+        "emergente": true
+      },
+      {
+        "snapshot": 3,
+        "reference": 1,
+        "nom": "Analyse de réseaux & communautés",
+        "communaute": "K3",
+        "taille": 7,
+        "nouveaux_concepts": "KG temporel",
+        "part_nouveaux_concepts": 0.14285714285714285,
+        "part_nouvelles_aretes": 0.16666666666666666,
+        "jaccard_max": 0.8571428571428571,
+        "croissance": 0.16666666666666674,
+        "delta_intermediarite": -0.15256058866377775,
+        "score_emergence": 0.1507936507936508,
+        "emergente": false
+      },
+      {
+        "snapshot": 3,
+        "reference": 1,
+        "nom": "Apprentissage automatique & données",
+        "communaute": "K1",
+        "taille": 5,
+        "nouveaux_concepts": "",
+        "part_nouveaux_concepts": 0.0,
+        "part_nouvelles_aretes": 0.0,
+        "jaccard_max": 0.8333333333333334,
+        "croissance": -0.16666666666666663,
+        "delta_intermediarite": -0.28019844356375334,
+        "score_emergence": 0.055555555555555546,
+        "emergente": false
+      }
+    ],
+    "nouveaux_concepts_ponts": [
+      {
+        "snapshot": 2,
+        "id": "C21",
+        "concept": "Modèles Transformer",
+        "voisins": "Apprentissage profond, LLM",
+        "communautes_t-1_reliees": "K1",
+        "n_communautes_reliees": 1,
+        "pont": false
+      },
+      {
+        "snapshot": 2,
+        "id": "C22",
+        "concept": "Grands modèles de langage (LLM)",
+        "voisins": "Transformer, Graphe de connaissances",
+        "communautes_t-1_reliees": "K2",
+        "n_communautes_reliees": 1,
+        "pont": false
+      },
+      {
+        "snapshot": 2,
+        "id": "C23",
+        "concept": "Représentation vectorielle des graphes de connaissances",
+        "voisins": "Graphe de connaissances, Recommandation",
+        "communautes_t-1_reliees": "K2",
+        "n_communautes_reliees": 1,
+        "pont": false
+      },
+      {
+        "snapshot": 2,
+        "id": "C24",
+        "concept": "Recherche sémantique",
+        "voisins": "Graphe de connaissances, Recherche d'information",
+        "communautes_t-1_reliees": "K2",
+        "n_communautes_reliees": 1,
+        "pont": false
+      },
+      {
+        "snapshot": 2,
+        "id": "C25",
+        "concept": "Recherche d'information",
+        "voisins": "Recherche sémantique, TALN",
+        "communautes_t-1_reliees": "K2",
+        "n_communautes_reliees": 1,
+        "pont": false
+      },
+      {
+        "snapshot": 3,
+        "id": "C26",
+        "concept": "Génération augmentée par récupération sur graphes (Graph RAG)",
+        "voisins": "LLM, Graphe de connaissances, Applications Graph RAG",
+        "communautes_t-1_reliees": "K4, K5",
+        "n_communautes_reliees": 2,
+        "pont": true
+      },
+      {
+        "snapshot": 3,
+        "id": "C27",
+        "concept": "Applications de Graph RAG",
+        "voisins": "Graph RAG, Recherche sémantique",
+        "communautes_t-1_reliees": "K2",
+        "n_communautes_reliees": 1,
+        "pont": false
+      },
+      {
+        "snapshot": 3,
+        "id": "C28",
+        "concept": "Complétion de graphes de connaissances",
+        "voisins": "Graphe de connaissances, KG embeddings",
+        "communautes_t-1_reliees": "K4",
+        "n_communautes_reliees": 1,
+        "pont": false
+      },
+      {
+        "snapshot": 3,
+        "id": "C29",
+        "concept": "Graphe de connaissances temporel",
+        "voisins": "Graphe de connaissances, Détection de communautés",
+        "communautes_t-1_reliees": "K3, K4",
+        "n_communautes_reliees": 2,
+        "pont": true
+      },
+      {
+        "snapshot": 3,
+        "id": "C30",
+        "concept": "Recommandation explicable",
+        "voisins": "XAI, Recommandation",
+        "communautes_t-1_reliees": "K4",
+        "n_communautes_reliees": 1,
+        "pont": false
+      }
+    ],
+    "groupes_ponts": [
+      {
+        "snapshot": 2,
+        "groupe_nouveaux": "Transformer, LLM",
+        "concepts_anciens_relies": "Apprentissage profond, Graphe de connaissances",
+        "communautes_t-1_reliees": "K1, K2",
+        "n_communautes_reliees": 2,
+        "pont": true
+      },
+      {
+        "snapshot": 2,
+        "groupe_nouveaux": "Recherche sémantique, Recherche d'information",
+        "concepts_anciens_relies": "TALN, Graphe de connaissances",
+        "communautes_t-1_reliees": "K2",
+        "n_communautes_reliees": 1,
+        "pont": false
+      },
+      {
+        "snapshot": 2,
+        "groupe_nouveaux": "KG embeddings",
+        "concepts_anciens_relies": "Graphe de connaissances, Recommandation",
+        "communautes_t-1_reliees": "K2",
+        "n_communautes_reliees": 1,
+        "pont": false
+      },
+      {
+        "snapshot": 3,
+        "groupe_nouveaux": "Graph RAG, Applications Graph RAG",
+        "concepts_anciens_relies": "Graphe de connaissances, LLM, Recherche sémantique",
+        "communautes_t-1_reliees": "K2, K4, K5",
+        "n_communautes_reliees": 3,
+        "pont": true
+      },
+      {
+        "snapshot": 3,
+        "groupe_nouveaux": "KG temporel",
+        "concepts_anciens_relies": "Graphe de connaissances, Détection de communautés",
+        "communautes_t-1_reliees": "K3, K4",
+        "n_communautes_reliees": 2,
+        "pont": true
+      },
+      {
+        "snapshot": 3,
+        "groupe_nouveaux": "Recommandation explicable",
+        "concepts_anciens_relies": "Recommandation, XAI",
+        "communautes_t-1_reliees": "K4",
+        "n_communautes_reliees": 1,
+        "pont": false
+      },
+      {
+        "snapshot": 3,
+        "groupe_nouveaux": "Complétion de KG",
+        "concepts_anciens_relies": "Graphe de connaissances, KG embeddings",
+        "communautes_t-1_reliees": "K4",
+        "n_communautes_reliees": 1,
+        "pont": false
+      }
+    ],
+    "liens_inter": [
+      {
+        "snapshot": 1,
+        "paire": "K1 – K2",
+        "aretes": 2
+      },
+      {
+        "snapshot": 1,
+        "paire": "K2 – K3",
+        "aretes": 2
+      },
+      {
+        "snapshot": 1,
+        "paire": "K2 – K4",
+        "aretes": 1
+      },
+      {
+        "snapshot": 1,
+        "paire": "K1 – K3",
+        "aretes": 1
+      },
+      {
+        "snapshot": 2,
+        "paire": "K2 – K4",
+        "aretes": 3
+      },
+      {
+        "snapshot": 2,
+        "paire": "K4 – K5",
+        "aretes": 2
+      },
+      {
+        "snapshot": 2,
+        "paire": "K3 – K4",
+        "aretes": 2
+      },
+      {
+        "snapshot": 2,
+        "paire": "K2 – K5",
+        "aretes": 1
+      },
+      {
+        "snapshot": 2,
+        "paire": "K1 – K5",
+        "aretes": 1
+      },
+      {
+        "snapshot": 2,
+        "paire": "K1 – K3",
+        "aretes": 1
+      },
+      {
+        "snapshot": 3,
+        "paire": "K2 – K4",
+        "aretes": 3
+      },
+      {
+        "snapshot": 3,
+        "paire": "K3 – K4",
+        "aretes": 3
+      },
+      {
+        "snapshot": 3,
+        "paire": "K4 – K5",
+        "aretes": 2
+      },
+      {
+        "snapshot": 3,
+        "paire": "K1 – K4",
+        "aretes": 1
+      },
+      {
+        "snapshot": 3,
+        "paire": "K1 – K5",
+        "aretes": 1
+      },
+      {
+        "snapshot": 3,
+        "paire": "K1 – K2",
+        "aretes": 1
+      },
+      {
+        "snapshot": 3,
+        "paire": "K1 – K3",
+        "aretes": 1
+      },
+      {
+        "snapshot": 3,
+        "paire": "K2 – K5",
+        "aretes": 1
+      }
+    ],
+    "centralite_nouveaux": [
+      {
+        "snapshot": 2,
+        "id": "C21",
+        "label": "Transformer",
+        "apparition": 2,
+        "degre": 2,
+        "degree_centrality": 0.08333333333333333,
+        "betweenness": 0.02958937198067633,
+        "closeness": 0.3116883116883117,
+        "participation": 0.0,
+        "communaute": "K5"
+      },
+      {
+        "snapshot": 3,
+        "id": "C21",
+        "label": "Transformer",
+        "apparition": 2,
+        "degre": 2,
+        "degree_centrality": 0.06896551724137931,
+        "betweenness": 0.029022988505747128,
+        "closeness": 0.31521739130434784,
+        "participation": 0.0,
+        "communaute": "K5"
+      },
+      {
+        "snapshot": 2,
+        "id": "C22",
+        "label": "LLM",
+        "apparition": 2,
+        "degre": 2,
+        "degree_centrality": 0.08333333333333333,
+        "betweenness": 0.08091787439613528,
+        "closeness": 0.38095238095238093,
+        "participation": 0.5,
+        "communaute": "K5"
+      },
+      {
+        "snapshot": 3,
+        "id": "C22",
+        "label": "LLM",
+        "apparition": 2,
+        "degre": 3,
+        "degree_centrality": 0.10344827586206896,
+        "betweenness": 0.07684729064039408,
+        "closeness": 0.3972602739726027,
+        "participation": 0.4444444444444444,
+        "communaute": "K5"
+      },
+      {
+        "snapshot": 2,
+        "id": "C23",
+        "label": "KG embeddings",
+        "apparition": 2,
+        "degre": 2,
+        "degree_centrality": 0.08333333333333333,
+        "betweenness": 0.0,
+        "closeness": 0.36363636363636365,
+        "participation": 0.0,
+        "communaute": "K4"
+      },
+      {
+        "snapshot": 3,
+        "id": "C23",
+        "label": "KG embeddings",
+        "apparition": 2,
+        "degre": 3,
+        "degree_centrality": 0.10344827586206896,
+        "betweenness": 0.0020525451559934315,
+        "closeness": 0.3815789473684211,
+        "participation": 0.0,
+        "communaute": "K4"
+      },
+      {
+        "snapshot": 2,
+        "id": "C24",
+        "label": "Recherche sémantique",
+        "apparition": 2,
+        "degre": 2,
+        "degree_centrality": 0.08333333333333333,
+        "betweenness": 0.05253623188405797,
+        "closeness": 0.375,
+        "participation": 0.5,
+        "communaute": "K2"
+      },
+      {
+        "snapshot": 3,
+        "id": "C24",
+        "label": "Recherche sémantique",
+        "apparition": 2,
+        "degre": 3,
+        "degree_centrality": 0.10344827586206896,
+        "betweenness": 0.07899366643209008,
+        "closeness": 0.3918918918918919,
+        "participation": 0.6666666666666667,
+        "communaute": "K2"
+      },
+      {
+        "snapshot": 2,
+        "id": "C25",
+        "label": "Recherche d'information",
+        "apparition": 2,
+        "degre": 2,
+        "degree_centrality": 0.08333333333333333,
+        "betweenness": 0.00966183574879227,
+        "closeness": 0.32,
+        "participation": 0.0,
+        "communaute": "K2"
+      },
+      {
+        "snapshot": 3,
+        "id": "C25",
+        "label": "Recherche d'information",
+        "apparition": 2,
+        "degre": 2,
+        "degree_centrality": 0.06896551724137931,
+        "betweenness": 0.01081984517945109,
+        "closeness": 0.32222222222222224,
+        "participation": 0.0,
+        "communaute": "K2"
+      },
+      {
+        "snapshot": 3,
+        "id": "C26",
+        "label": "Graph RAG",
+        "apparition": 3,
+        "degre": 3,
+        "degree_centrality": 0.10344827586206896,
+        "betweenness": 0.03348580811634999,
+        "closeness": 0.3918918918918919,
+        "participation": 0.4444444444444444,
+        "communaute": "K5"
+      },
+      {
+        "snapshot": 3,
+        "id": "C27",
+        "label": "Applications Graph RAG",
+        "apparition": 3,
+        "degre": 2,
+        "degree_centrality": 0.06896551724137931,
+        "betweenness": 0.0024630541871921183,
+        "closeness": 0.29896907216494845,
+        "participation": 0.5,
+        "communaute": "K5"
+      },
+      {
+        "snapshot": 3,
+        "id": "C28",
+        "label": "Complétion de KG",
+        "apparition": 3,
+        "degre": 2,
+        "degree_centrality": 0.06896551724137931,
+        "betweenness": 0.0,
+        "closeness": 0.3717948717948718,
+        "participation": 0.0,
+        "communaute": "K4"
+      },
+      {
+        "snapshot": 3,
+        "id": "C29",
+        "label": "KG temporel",
+        "apparition": 3,
+        "degre": 2,
+        "degree_centrality": 0.06896551724137931,
+        "betweenness": 0.10095003518648837,
+        "closeness": 0.4264705882352941,
+        "participation": 0.5,
+        "communaute": "K3"
+      },
+      {
+        "snapshot": 3,
+        "id": "C30",
+        "label": "Recommandation explicable",
+        "apparition": 3,
+        "degre": 2,
+        "degree_centrality": 0.06896551724137931,
+        "betweenness": 0.0012315270935960591,
+        "closeness": 0.28431372549019607,
+        "participation": 0.0,
+        "communaute": "K4"
+      }
+    ],
+    "top_delta_btw": [
+      {
+        "label": "Graphe de connaissances",
+        "betweenness_S1": 0.6169590643274854,
+        "betweenness_S3": 0.7288763781374619
+      },
+      {
+        "label": "Recommandation",
+        "betweenness_S1": 0.0,
+        "betweenness_S3": 0.03489326765188834
+      },
+      {
+        "label": "XAI",
+        "betweenness_S1": 0.0,
+        "betweenness_S3": 0.03160919540229885
+      },
+      {
+        "label": "Apprentissage profond",
+        "betweenness_S1": 0.0,
+        "betweenness_S3": 0.016215106732348113
+      },
+      {
+        "label": "Louvain",
+        "betweenness_S1": 0.0,
+        "betweenness_S3": 0.0
+      }
+    ]
+  }
+}

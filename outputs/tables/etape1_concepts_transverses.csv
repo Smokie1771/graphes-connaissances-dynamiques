@@ -1,0 +1,21 @@
+﻿id,concept,categorie,degre,categories_voisines,domaines_voisins,intermediarite
+C5,Graphe de connaissances,Technologie,8,4,"IA, XAI",0.6169590643274854
+C7,Détection de communautés,Méthode,5,4,Réseaux sociaux,0.3128654970760234
+C6,Réseaux de neurones sur graphes,Méthode,2,2,,0.23391812865497075
+C2,Apprentissage automatique,Domaine,4,2,"Apprentissage profond, IA, TALN",0.21929824561403508
+C1,Intelligence artificielle,Domaine,2,2,Apprentissage auto.,0.16374269005847952
+C11,Web sémantique,Technologie,2,2,,0.10526315789473684
+C17,Regroupement (Clustering),Méthode,2,2,Fouille de données,0.0935672514619883
+C15,Fouille de données,Domaine,2,2,,0.07017543859649122
+C8,Analyse de centralité,Méthode,2,2,Réseaux sociaux,0.06432748538011696
+C4,Traitement automatique du langage naturel,Domaine,3,2,Apprentissage auto.,0.049707602339181284
+C13,Reconnaissance d'entités,Méthode,2,2,TALN,0.03216374269005848
+C14,Extraction de relations,Méthode,2,2,TALN,0.03216374269005848
+C20,Big Data,Technologie,2,1,"Apprentissage auto., Fouille de données",0.08771929824561403
+C16,Analyse des réseaux sociaux,Domaine,2,1,,0.029239766081871343
+C3,Apprentissage profond,Domaine,1,1,Apprentissage auto.,0.0
+C9,Modularité,Mesure,1,1,,0.0
+C10,Algorithme de Louvain,Algorithme,1,1,,0.0
+C12,Ontologie,Concept,1,1,,0.0
+C18,Systèmes de recommandation,Application,1,1,,0.0
+C19,Intelligence artificielle explicable,Domaine,1,1,,0.0

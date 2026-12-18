@@ -1,0 +1,360 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="apparition" attr.type="long"/>
+<key id="d6" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d5" for="node" attr.name="apparition" attr.type="long"/>
+<key id="d4" for="node" attr.name="categorie" attr.type="string"/>
+<key id="d3" for="node" attr.name="label" attr.type="string"/>
+<key id="d2" for="node" attr.name="concept" attr.type="string"/>
+<key id="d1" for="graph" attr.name="snapshot" attr.type="long"/>
+<key id="d0" for="graph" attr.name="name" attr.type="string"/>
+<graph edgedefault="directed"><data key="d0">Snapshot 3</data>
+<data key="d1">3</data>
+<node id="C1">
+  <data key="d2">Intelligence artificielle</data>
+  <data key="d3">IA</data>
+  <data key="d4">Domaine</data>
+  <data key="d5">1</data>
+</node>
+<node id="C2">
+  <data key="d2">Apprentissage automatique</data>
+  <data key="d3">Apprentissage auto.</data>
+  <data key="d4">Domaine</data>
+  <data key="d5">1</data>
+</node>
+<node id="C3">
+  <data key="d2">Apprentissage profond</data>
+  <data key="d3">Apprentissage profond</data>
+  <data key="d4">Domaine</data>
+  <data key="d5">1</data>
+</node>
+<node id="C4">
+  <data key="d2">Traitement automatique du langage naturel</data>
+  <data key="d3">TALN</data>
+  <data key="d4">Domaine</data>
+  <data key="d5">1</data>
+</node>
+<node id="C5">
+  <data key="d2">Graphe de connaissances</data>
+  <data key="d3">Graphe de connaissances</data>
+  <data key="d4">Technologie</data>
+  <data key="d5">1</data>
+</node>
+<node id="C6">
+  <data key="d2">Réseaux de neurones sur graphes</data>
+  <data key="d3">GNN</data>
+  <data key="d4">Méthode</data>
+  <data key="d5">1</data>
+</node>
+<node id="C7">
+  <data key="d2">Détection de communautés</data>
+  <data key="d3">Détection de communautés</data>
+  <data key="d4">Méthode</data>
+  <data key="d5">1</data>
+</node>
+<node id="C8">
+  <data key="d2">Analyse de centralité</data>
+  <data key="d3">Analyse de centralité</data>
+  <data key="d4">Méthode</data>
+  <data key="d5">1</data>
+</node>
+<node id="C9">
+  <data key="d2">Modularité</data>
+  <data key="d3">Modularité</data>
+  <data key="d4">Mesure</data>
+  <data key="d5">1</data>
+</node>
+<node id="C10">
+  <data key="d2">Algorithme de Louvain</data>
+  <data key="d3">Louvain</data>
+  <data key="d4">Algorithme</data>
+  <data key="d5">1</data>
+</node>
+<node id="C11">
+  <data key="d2">Web sémantique</data>
+  <data key="d3">Web sémantique</data>
+  <data key="d4">Technologie</data>
+  <data key="d5">1</data>
+</node>
+<node id="C12">
+  <data key="d2">Ontologie</data>
+  <data key="d3">Ontologie</data>
+  <data key="d4">Concept</data>
+  <data key="d5">1</data>
+</node>
+<node id="C13">
+  <data key="d2">Reconnaissance d'entités</data>
+  <data key="d3">Reconnaissance d'entités</data>
+  <data key="d4">Méthode</data>
+  <data key="d5">1</data>
+</node>
+<node id="C14">
+  <data key="d2">Extraction de relations</data>
+  <data key="d3">Extraction de relations</data>
+  <data key="d4">Méthode</data>
+  <data key="d5">1</data>
+</node>
+<node id="C15">
+  <data key="d2">Fouille de données</data>
+  <data key="d3">Fouille de données</data>
+  <data key="d4">Domaine</data>
+  <data key="d5">1</data>
+</node>
+<node id="C16">
+  <data key="d2">Analyse des réseaux sociaux</data>
+  <data key="d3">Réseaux sociaux</data>
+  <data key="d4">Domaine</data>
+  <data key="d5">1</data>
+</node>
+<node id="C17">
+  <data key="d2">Regroupement (Clustering)</data>
+  <data key="d3">Clustering</data>
+  <data key="d4">Méthode</data>
+  <data key="d5">1</data>
+</node>
+<node id="C18">
+  <data key="d2">Systèmes de recommandation</data>
+  <data key="d3">Recommandation</data>
+  <data key="d4">Application</data>
+  <data key="d5">1</data>
+</node>
+<node id="C19">
+  <data key="d2">Intelligence artificielle explicable</data>
+  <data key="d3">XAI</data>
+  <data key="d4">Domaine</data>
+  <data key="d5">1</data>
+</node>
+<node id="C20">
+  <data key="d2">Big Data</data>
+  <data key="d3">Big Data</data>
+  <data key="d4">Technologie</data>
+  <data key="d5">1</data>
+</node>
+<node id="C21">
+  <data key="d2">Modèles Transformer</data>
+  <data key="d3">Transformer</data>
+  <data key="d4">Méthode</data>
+  <data key="d5">2</data>
+</node>
+<node id="C22">
+  <data key="d2">Grands modèles de langage (LLM)</data>
+  <data key="d3">LLM</data>
+  <data key="d4">Modèle</data>
+  <data key="d5">2</data>
+</node>
+<node id="C23">
+  <data key="d2">Représentation vectorielle des graphes de connaissances</data>
+  <data key="d3">KG embeddings</data>
+  <data key="d4">Méthode</data>
+  <data key="d5">2</data>
+</node>
+<node id="C24">
+  <data key="d2">Recherche sémantique</data>
+  <data key="d3">Recherche sémantique</data>
+  <data key="d4">Application</data>
+  <data key="d5">2</data>
+</node>
+<node id="C25">
+  <data key="d2">Recherche d'information</data>
+  <data key="d3">Recherche d'information</data>
+  <data key="d4">Domaine</data>
+  <data key="d5">2</data>
+</node>
+<node id="C26">
+  <data key="d2">Génération augmentée par récupération sur graphes (Graph RAG)</data>
+  <data key="d3">Graph RAG</data>
+  <data key="d4">Méthode</data>
+  <data key="d5">3</data>
+</node>
+<node id="C27">
+  <data key="d2">Applications de Graph RAG</data>
+  <data key="d3">Applications Graph RAG</data>
+  <data key="d4">Application</data>
+  <data key="d5">3</data>
+</node>
+<node id="C28">
+  <data key="d2">Complétion de graphes de connaissances</data>
+  <data key="d3">Complétion de KG</data>
+  <data key="d4">Méthode</data>
+  <data key="d5">3</data>
+</node>
+<node id="C29">
+  <data key="d2">Graphe de connaissances temporel</data>
+  <data key="d3">KG temporel</data>
+  <data key="d4">Technologie</data>
+  <data key="d5">3</data>
+</node>
+<node id="C30">
+  <data key="d2">Recommandation explicable</data>
+  <data key="d3">Recommandation explicable</data>
+  <data key="d4">Application</data>
+  <data key="d5">3</data>
+</node>
+<edge source="C1" target="C2">
+  <data key="d6">inclut</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C1" target="C5">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C2" target="C3">
+  <data key="d6">inclut</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C2" target="C4">
+  <data key="d6">inclut</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C3" target="C21">
+  <data key="d6">inclut</data>
+  <data key="d7">2</data>
+</edge>
+<edge source="C4" target="C13">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C4" target="C14">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C5" target="C11">
+  <data key="d6">repose sur</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C5" target="C13">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C5" target="C14">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C5" target="C6">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C5" target="C24">
+  <data key="d6">favorise</data>
+  <data key="d7">2</data>
+</edge>
+<edge source="C5" target="C23">
+  <data key="d6">utilise</data>
+  <data key="d7">2</data>
+</edge>
+<edge source="C5" target="C28">
+  <data key="d6">favorise</data>
+  <data key="d7">3</data>
+</edge>
+<edge source="C6" target="C7">
+  <data key="d6">favorise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C7" target="C9">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C7" target="C10">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C8" target="C5">
+  <data key="d6">analyse</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C9" target="C7">
+  <data key="d6">évalue</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C11" target="C12">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C15" target="C17">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C16" target="C8">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C16" target="C7">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C17" target="C7">
+  <data key="d6">favorise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C18" target="C5">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C19" target="C5">
+  <data key="d6">utilise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C20" target="C2">
+  <data key="d6">favorise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C20" target="C15">
+  <data key="d6">favorise</data>
+  <data key="d7">1</data>
+</edge>
+<edge source="C21" target="C22">
+  <data key="d6">favorise</data>
+  <data key="d7">2</data>
+</edge>
+<edge source="C22" target="C5">
+  <data key="d6">utilise</data>
+  <data key="d7">2</data>
+</edge>
+<edge source="C22" target="C26">
+  <data key="d6">favorise</data>
+  <data key="d7">3</data>
+</edge>
+<edge source="C23" target="C18">
+  <data key="d6">favorise</data>
+  <data key="d7">2</data>
+</edge>
+<edge source="C24" target="C25">
+  <data key="d6">utilise</data>
+  <data key="d7">2</data>
+</edge>
+<edge source="C25" target="C4">
+  <data key="d6">utilise</data>
+  <data key="d7">2</data>
+</edge>
+<edge source="C26" target="C5">
+  <data key="d6">utilise</data>
+  <data key="d7">3</data>
+</edge>
+<edge source="C26" target="C27">
+  <data key="d6">favorise</data>
+  <data key="d7">3</data>
+</edge>
+<edge source="C27" target="C24">
+  <data key="d6">utilise</data>
+  <data key="d7">3</data>
+</edge>
+<edge source="C28" target="C23">
+  <data key="d6">utilise</data>
+  <data key="d7">3</data>
+</edge>
+<edge source="C29" target="C5">
+  <data key="d6">étend</data>
+  <data key="d7">3</data>
+</edge>
+<edge source="C29" target="C7">
+  <data key="d6">favorise</data>
+  <data key="d7">3</data>
+</edge>
+<edge source="C30" target="C19">
+  <data key="d6">utilise</data>
+  <data key="d7">3</data>
+</edge>
+<edge source="C30" target="C18">
+  <data key="d6">étend</data>
+  <data key="d7">3</data>
+</edge>
+</graph></graphml>

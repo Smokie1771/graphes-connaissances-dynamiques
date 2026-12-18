@@ -1,0 +1,11 @@
+﻿snapshot,id,concept,voisins,communautes_t-1_reliees,n_communautes_reliees,pont
+2,C21,Modèles Transformer,"Apprentissage profond, LLM",K1,1,False
+2,C22,Grands modèles de langage (LLM),"Transformer, Graphe de connaissances",K2,1,False
+2,C23,Représentation vectorielle des graphes de connaissances,"Graphe de connaissances, Recommandation",K2,1,False
+2,C24,Recherche sémantique,"Graphe de connaissances, Recherche d'information",K2,1,False
+2,C25,Recherche d'information,"Recherche sémantique, TALN",K2,1,False
+3,C26,Génération augmentée par récupération sur graphes (Graph RAG),"LLM, Graphe de connaissances, Applications Graph RAG","K4, K5",2,True
+3,C27,Applications de Graph RAG,"Graph RAG, Recherche sémantique",K2,1,False
+3,C28,Complétion de graphes de connaissances,"Graphe de connaissances, KG embeddings",K4,1,False
+3,C29,Graphe de connaissances temporel,"Graphe de connaissances, Détection de communautés","K3, K4",2,True
+3,C30,Recommandation explicable,"XAI, Recommandation",K4,1,False

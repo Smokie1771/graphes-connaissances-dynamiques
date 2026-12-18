@@ -1,0 +1,8 @@
+| id   | label                    | concept                         |   n_composantes |   taille_lcc |   part_lcc |   efficacite_globale |   perte_efficacite_% | noeuds_detaches                                |
+|:-----|:-------------------------|:--------------------------------|----------------:|-------------:|-----------:|---------------------:|---------------------:|:-----------------------------------------------|
+| C5   | Graphe de connaissances  | Graphe de connaissances         |               4 |           15 |      0.789 |                0.245 |               43.022 | Web sémantique, Ontologie, Recommandation, XAI |
+| C7   | Détection de communautés | Détection de communautés        |               3 |           17 |      0.895 |                0.348 |               19.185 | Modularité, Louvain                            |
+| C2   | Apprentissage auto.      | Apprentissage automatique       |               2 |           18 |      0.947 |                0.381 |               11.389 | Apprentissage profond                          |
+| C11  | Web sémantique           | Web sémantique                  |               2 |           18 |      0.947 |                0.400 |                6.950 | Ontologie                                      |
+| C6   | GNN                      | Réseaux de neurones sur graphes |               1 |           19 |      1.000 |                0.411 |                4.344 |                                                |
+| C1   | IA                       | Intelligence artificielle       |               1 |           19 |      1.000 |                0.417 |                3.143 |                                                |

@@ -1,0 +1,4 @@
+﻿snapshot,n_noeuds,n_aretes,connexe,n_composantes,tailles_composantes,noeuds_isoles,densite,diametre_lcc,distance_moyenne_lcc,efficacite_globale,clustering_moyen,faiblement_connexe_oriente,n_composantes_fortement_connexes
+1,20,23,True,1,[20],[],0.12105263157894737,6,2.9,0.4300877192982458,0.0,True,19
+2,25,31,True,1,[25],[],0.10333333333333333,6,2.9066666666666667,0.4208888888888897,0.08072727272727272,True,22
+3,30,41,True,1,[30],[],0.09425287356321839,6,2.9080459770114944,0.4171647509578529,0.08998778998778997,True,26
